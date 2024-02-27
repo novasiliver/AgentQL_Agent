@@ -1,5 +1,4 @@
 """This example demonstrates how to levergae to_data() method provided by AgentQL."""
-import time
 import webql
 
 # Importing the default PlaywrightWebDriver from AgentQL library
